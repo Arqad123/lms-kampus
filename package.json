@@ -1,0 +1,13 @@
+{
+  "name": "lms-kampus",
+  "version": "1.0.0",
+  "description": "LMS sederhana yang terhubung ke Nextcloud untuk materi dan tugas",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "dotenv": "^16.4.5"
+  }
+}

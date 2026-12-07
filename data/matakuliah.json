@@ -1,0 +1,23 @@
+[
+  {
+    "kode": "KA01",
+    "nama": "Komputasi Awan",
+    "dosen": "dosen_cloud",
+    "kelas": "TI-D",
+    "pertemuan": 14
+  },
+  {
+    "kode": "JK02",
+    "nama": "Jaringan Komputer",
+    "dosen": "dosen_cloud",
+    "kelas": "TI-E",
+    "pertemuan": 14
+  },
+  {
+    "kode": "BD03",
+    "nama": "Basis Data",
+    "dosen": "dosen_cloud",
+    "kelas": "TI-D",
+    "pertemuan": 14
+  }
+]
